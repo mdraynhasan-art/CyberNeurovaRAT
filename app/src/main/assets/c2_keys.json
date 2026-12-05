@@ -1,0 +1,7 @@
+{
+  "default_host": "127.0.0.1",
+  "default_tcp_port": 8080,
+  "default_ws_port": 8081,
+  "aes_key_template": "REPLACE_WITH_GENERATED_KEY",
+  "version": "1.0"
+}
